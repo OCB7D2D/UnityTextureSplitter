@@ -78,7 +78,7 @@ namespace UnityTextureSplitter
             while (y >= h) y -= h;
             while (x < 0) x += w;
             while (y < 0) y += h;
-            return from[y * h + x];
+            return from[y * w + x];
         }
 
         private Color32[] GetPixels(Texture2D src, Color32[] from,
@@ -89,7 +89,7 @@ namespace UnityTextureSplitter
             var rv = new Color32[width * height];
             for (int y = 0; y < height; y++)
                 for (int x = 0; x < width; x++)
-                    rv[y * height + x] = GetPixel(
+                    rv[y * width + x] = GetPixel(
                         from, x + off_x, y + off_y, w, h);
             return rv;
         }

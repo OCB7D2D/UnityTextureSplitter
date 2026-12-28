@@ -28,6 +28,10 @@ also just edit/create `Packages/manifest.json` with the following:
 
 ## Changelog
 
+### Unreleased
+
+- Fix wrong pixels or an error if the texture or its parts aren't square
+
 ### Version 0.1.0
 
 - Initial version
