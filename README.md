@@ -31,6 +31,7 @@ also just edit/create `Packages/manifest.json` with the following:
 ### Unreleased
 
 - Fix wrong pixels or an error if the texture or its parts aren't square
+- Fix missing import settings for grids with more rows than columns
 
 ### Version 0.1.0
 

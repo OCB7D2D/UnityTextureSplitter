@@ -122,7 +122,7 @@ namespace UnityTextureSplitter
             AssetDatabase.Refresh();
             for (int w = 0; w <= script.TextureSplitWidth; w++)
             {
-                for (int h = 0; h <= script.TextureSplitWidth; h++)
+                for (int h = 0; h <= script.TextureSplitHeight; h++)
                 {
                     var path = string.Format(output, w, h);
                     if (AssetImporter.GetAtPath(path) is TextureImporter result)
