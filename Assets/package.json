@@ -1,7 +1,8 @@
 {
+    "unity": "2018.3",
+    "version": "0.1.0",
+    "author": { "name": "OCB7D2D" },
     "name": "ch.ocbnet.texturesplitter",
     "displayName": "OCB Texture Splitter",
-    "version": "0.1.0",
-    "unity": "2018.3",
     "description": "Split textures into grid cells."
 }
