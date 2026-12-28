@@ -13,7 +13,7 @@ https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@master
 
 Use a release branch to install a specific version, for example:
 
-https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@0.1.1
+https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@0.1.2
 
 See the [available branches](https://github.com/OCB7D2D/UnityTextureSplitter/branches).
 
@@ -52,7 +52,7 @@ The new textures are stored next to the asset:
 
 ## Changelog
 
-### Unreleased
+### Version 0.1.2
 
 - Fix wrong pixels or an error if the texture or its parts aren't square
 - Fix missing import settings for grids with more rows than columns
