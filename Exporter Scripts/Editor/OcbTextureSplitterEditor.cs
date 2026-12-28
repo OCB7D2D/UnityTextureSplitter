@@ -200,9 +200,9 @@ namespace UnityTextureSplitter
                 float x = pixels[i].r / 255f * 2 - 1;
                 float y = pixels[i].g / 255f * 2 - 1;
                 // Get `z` via `1 = sqrt(x^2 + y^2 + z^2)`
-                float z = Mathf.Sqrt(1 - x * x - y * y);
+                float z = Mathf.Sqrt(Mathf.Max(0, 1 - x * x - y * y));
                 pixels[i].b = (byte)((z * 0.5f + 0.5f) * 255f + 0.5f);
-                pixels[i].a = 1;
+                pixels[i].a = 255;
             }
             return pixels;
         }
