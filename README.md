@@ -1,30 +1,54 @@
 # UnityTextureSplitter
 
-Unity Package to split texture into grid cells
+Unity package to split a texture into a grid of smaller textures. Use it for texture
+sheets, or to cut a large texture into tiles.
+
+## Installation
+
+Add this Git URL using the Unity Package Manager:
 
 https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@master
 
-### Use specific version
+### Use a specific version
 
-You may also use a specific version by specifying a release:
+Use a release branch to install a specific version, for example:
 
-https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@0.6.5
+https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@0.1.1
 
-See https://github.com/OCB7D2D/UnityTextureSplitter/branches
+See the [available branches](https://github.com/OCB7D2D/UnityTextureSplitter/branches).
 
-### Add as dependency to your unity project
+### Add as a dependency to your Unity project
 
-If you want to add this exporter as a dependency to your project,
-you can either do that by using the package manager, or you could
-also just edit/create `Packages/manifest.json` with the following:
+Add the Git URL using the Unity Package Manager, or add it to
+`Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "ch.ocbnet.texturechannelpacker": "https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@master",
+    "ch.ocbnet.texturesplitter": "https://github.com/OCB7D2D/UnityTextureSplitter.git#upm@master"
   }
 }
 ```
+
+## Quick start
+
+1. Create an asset via **Assets > Create > Texture Splitter**.
+2. Select the texture to split as **Input**.
+3. Click the buttons that start with **Fix**, if there are any.
+4. Select the number of columns (**Splits Width**) and rows (**Splits Height**).
+5. Click **Create split textures**.
+
+![Inspector of a texture splitter](.images/texture-splitter.png)
+
+The new textures are stored next to the asset:
+
+![A texture with four parts, and the four created files](.images/split-result.png)
+
+## Documentation
+
+- [Split a texture](Docs/split-a-texture.md): all options, file names and import
+  settings
+- [Troubleshooting](Docs/troubleshooting.md): common problems
 
 ## Changelog
 
@@ -33,6 +57,10 @@ also just edit/create `Packages/manifest.json` with the following:
 - Fix wrong pixels or an error if the texture or its parts aren't square
 - Fix missing import settings for grids with more rows than columns
 - Fix created normal maps being almost fully transparent
+
+### Version 0.1.1
+
+- Switch package version for master to 9999.0.0
 
 ### Version 0.1.0
 
